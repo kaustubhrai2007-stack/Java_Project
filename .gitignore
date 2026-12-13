@@ -1,0 +1,7 @@
+*.class
+out/
+.idea/workspace.xml
+.idea/**/workspace.xml
+lib/*.jar
+tasks_export.csv
+.env
